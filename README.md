@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🦈 Shark Space
+#  Shark Space
 
 ### _Where Bold Ideas Meet Smart Capital_
 
@@ -41,8 +41,8 @@
 
 **Shark Space** _(also known as VentureBridge)_ is a cross-platform mobile application inspired by global investment programs like *Shark Tank*. It creates an intelligent digital ecosystem where:
 
-- 💼 **Entrepreneurs** can pitch their projects, showcase their vision, and reach serious investors.
-- 💰 **Investors** can discover, evaluate, and connect with promising ventures aligned with their interests.
+- **Entrepreneurs** can pitch their projects, showcase their vision, and reach serious investors.
+- **Investors** can discover, evaluate, and connect with promising ventures aligned with their interests.
 
 By combining a **smart matching algorithm**, **real-time communication**, and a **trust-driven rating system**, Shark Space removes friction from the investment journey — making the path from idea to funding faster, more transparent, and more efficient.
 
